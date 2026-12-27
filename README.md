@@ -9,3 +9,10 @@ RFM segmentation and cohort retention analysis on UK Online Retail II data(2009-
 5. How much revenue sits in the At Risk and Lost RFM segments to prioritize win-back campaigns?
 6. How do order size, AOV, and basket counts differ between bulk/wholesale buyers and smaller repeat buyers?
 7. How does cohort retention evolve over subsequent months after a customer's first purchase?
+
+
+## Data source
+
+Online Retail II by Daqing Chen, UCI Machine Learning Repository: https://doi.org/10.24432/C5CG6D
+
+Licensed under CC BY 4.0. The raw file is not included in this repository. Download it from the link above and save it as data/raw/online_retail_II.xlsx. See [data/README.md](data/README.md) for details.
